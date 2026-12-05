@@ -1,0 +1,218 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Әкімші",
+      "email": "admin@autorent.kz",
+      "password": "$2b$10$8Q10i65ExEnuOkw8PiUjtuDBBbazLelVTGNys4J1G4zY1XywhJfiO",
+      "role": "admin",
+      "avatar": "/uploads/c70ffa8a0c3a241e8319df64.png"
+    },
+    {
+      "id": 2,
+      "name": "Bakdaulet",
+      "email": "baxa@autorent.kz",
+      "password": "$2b$10$Olk67IE0S.IG7TNRxzNTw.xCbRSHBOoxjLHYWUPo0RlDSyegBCyUq",
+      "role": "customer",
+      "avatar": "/uploads/b91b225eea25a493695089d8.png"
+    },
+    {
+      "id": 3,
+      "name": "Тест",
+      "email": "test1795176273508@mail.kz",
+      "password": "$2b$10$G1wy3Y/zD196LAYK8Q0jGunSWFj.dCkQaZ4RJhbk4CKlsFYbBZug.",
+      "role": "customer"
+    },
+    {
+      "id": 4,
+      "name": "Alikhan",
+      "email": "alikh@autorent.kz",
+      "password": "$2b$10$TDx9U3TR8SB.Osw3KCCDxOaPX/jhsMpx/b9QHCsndnqPBpJzgqTZy",
+      "role": "customer"
+    },
+    {
+      "id": 5,
+      "name": "Бако",
+      "email": "bako@mail.kz",
+      "password": "$2b$10$9FTeZTESHM5txfDUWwr9ReVsL/5EaYYPDgq42Fl7nt9lVwKoMgUq6",
+      "role": "customer"
+    },
+    {
+      "id": 6,
+      "name": "Тест",
+      "email": "test1795180839053@mail.kz",
+      "password": "$2b$10$M7wqOdYvxHO0t6bcRqI1vuTKqd1E8QzGjbLB9l1FllNGCTm67S6J.",
+      "role": "customer"
+    },
+    {
+      "id": 7,
+      "name": "Moni",
+      "email": "moni@autorent.kz",
+      "password": "$2b$10$Lnx6Q.lyk3d3KnPplfnnQ.Sm7zMK0g/GYokQT6KjeX1iVhMT5CTqW",
+      "role": "customer"
+    },
+    {
+      "id": 8,
+      "name": "Бако",
+      "email": "bako2@mail.kz",
+      "password": "$2b$10$GeBYZA6m1LQqnjBh1z7NHe4bQw.I6p1hVKC./AskPzsQFInLN/9he",
+      "role": "customer"
+    },
+    {
+      "id": 9,
+      "name": "Тест",
+      "email": "test1795845751386@mail.kz",
+      "password": "$2b$10$aIZWa/vJAk4hN6mybq.HlO./0.l08mZ.GpugPT21LLRMpWlg7kOAm",
+      "role": "customer"
+    }
+  ],
+  "cars": [
+    {
+      "id": 1,
+      "brand": "Toyota",
+      "model": "Camry",
+      "year": 2022,
+      "pricePerDay": 25000,
+      "seats": 5,
+      "transmission": "Автомат",
+      "available": true,
+      "image": "/uploads/ffa23da05487f1bb11c02336.jpg"
+    },
+    {
+      "id": 2,
+      "brand": "Hyundai",
+      "model": "Elantra",
+      "year": 2021,
+      "pricePerDay": 18000,
+      "seats": 5,
+      "transmission": "Автомат",
+      "available": true,
+      "image": "/uploads/4bfe4df4617138295a45ca0d.jpg"
+    },
+    {
+      "id": 3,
+      "brand": "Kia",
+      "model": "Rio",
+      "year": 2020,
+      "pricePerDay": 12000,
+      "seats": 5,
+      "transmission": "Механика",
+      "available": true,
+      "image": "/uploads/163e3244c4f24f59ae9e7635.png"
+    },
+    {
+      "id": 4,
+      "brand": "BMW",
+      "model": "X5",
+      "year": 2023,
+      "pricePerDay": 60000,
+      "seats": 5,
+      "transmission": "Автомат",
+      "available": true,
+      "image": "/uploads/ed1933cdf6b26317991ce491.jpg"
+    },
+    {
+      "id": 5,
+      "brand": "Chevrolet",
+      "model": "Cobalt",
+      "year": 2019,
+      "pricePerDay": 10000,
+      "seats": 5,
+      "transmission": "Механика",
+      "available": false,
+      "image": "/uploads/443f2beb5bdfb9a8fbca1249.jpg"
+    },
+    {
+      "id": 7,
+      "brand": "Changan",
+      "model": "UNI-V",
+      "year": 2025,
+      "pricePerDay": 30000,
+      "seats": 5,
+      "transmission": "Автомат",
+      "available": true,
+      "image": "/uploads/d4dc9326c19429606c70f6e9.jpg"
+    },
+    {
+      "id": 8,
+      "brand": "Mercedes-Benz",
+      "model": "CLS",
+      "year": 2021,
+      "pricePerDay": 70000,
+      "seats": 5,
+      "transmission": "Автомат",
+      "available": true,
+      "image": "/uploads/c82574e4837e85bc4d3a1bf2.jpg"
+    },
+    {
+      "id": 12,
+      "brand": "Mercedes-Benz",
+      "model": "G-Class",
+      "year": 2024,
+      "pricePerDay": 35000,
+      "seats": 5,
+      "transmission": "Автомат",
+      "available": true,
+      "image": "/uploads/371ca5dc2fac0a003b840026.jpg"
+    }
+  ],
+  "rentals": [
+    {
+      "id": 1,
+      "userId": 2,
+      "carId": 3,
+      "carName": "Kia Rio",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-14",
+      "days": 2,
+      "totalPrice": 24000,
+      "comment": "",
+      "status": "approved",
+      "createdAt": "2026-11-13T15:27:19.353Z"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "carId": 1,
+      "carName": "Toyota Camry",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-21",
+      "days": 2,
+      "totalPrice": 50000,
+      "comment": "",
+      "status": "approved",
+      "createdAt": "2026-11-20T12:10:53.792Z"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "carId": 2,
+      "carName": "Hyundai Elantra",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-21",
+      "days": 2,
+      "totalPrice": 36000,
+      "comment": "",
+      "status": "approved",
+      "createdAt": "2026-11-20T12:15:50.379Z"
+    },
+    {
+      "id": 4,
+      "userId": 7,
+      "carId": 8,
+      "carName": "Mercedes-Benz CLS",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-26",
+      "days": 3,
+      "totalPrice": 210000,
+      "comment": "HBT",
+      "status": "approved",
+      "createdAt": "2026-11-20T21:11:46.050Z"
+    }
+  ],
+  "counters": {
+    "user": 10,
+    "car": 15,
+    "rental": 5
+  }
+}

@@ -1,0 +1,326 @@
+/* AutoRent — қою көк + алтын, жеңіл (performance-friendly) */
+:root {
+  --bg: #0b1530;
+  --surface: #121f45;
+  --surface-2: #1a2a5a;
+  --border: #25356b;
+  --text: #eef1fb;
+  --muted: #93a0c9;
+  --gold: #d4af37;
+  --gold-light: #e6c862;
+  --gold-dark: #b8932a;
+  --on-gold: #1a1405;
+  --ok: #34d399;
+  --danger: #fb7185;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* ---------- Шапка ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 32px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: var(--gold);
+  cursor: pointer;
+}
+.logo-img { height: 34px; width: auto; object-fit: contain; border-radius: 6px; }
+
+nav { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+nav span { font-size: 13px; color: var(--muted); margin-right: 8px; }
+
+/* ---------- Негізгі контейнер ---------- */
+main { max-width: 1040px; margin: 36px auto; padding: 0 20px; }
+h2 { margin: 0 0 20px; font-size: 26px; font-weight: 700; color: var(--gold); }
+h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; color: #fff; }
+p { color: var(--muted); }
+b { color: var(--text); }
+
+/* ---------- Батырмалар ---------- */
+button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--on-gold);
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+button:hover { background: var(--gold-light); border-color: var(--gold-light); }
+button:active { background: var(--gold-dark); }
+
+/* Шапкадағы батырмалар */
+button.ghost { background: transparent; color: var(--text); border-color: transparent; font-weight: 500; }
+button.ghost:hover { background: var(--surface-2); color: var(--gold-light); }
+
+button.gray { background: transparent; color: var(--text); border-color: var(--border); font-weight: 500; }
+button.gray:hover { background: var(--surface-2); border-color: var(--gold); }
+button.ok { background: var(--ok); border-color: var(--ok); color: #04261a; }
+button.ok:hover { background: #6ee7b7; border-color: #6ee7b7; }
+button.danger { background: transparent; color: var(--danger); border-color: #7f2f45; font-weight: 500; }
+button.danger:hover { background: #3a1626; border-color: var(--danger); }
+
+/* ---------- Карточкалар ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+
+.card, .box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.box { padding: 24px; }
+.card:hover { border-color: var(--gold); }
+.card h3 { margin: 0 0 4px; font-size: 18px; }
+.card > div { color: var(--muted); font-size: 14px; }
+
+.price { font-size: 20px; font-weight: 700; color: var(--gold); margin: 10px 0; }
+.card .price, .box .price { color: var(--gold); }
+
+/* ---------- Белгілер ---------- */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+.b-yes, .b-approved { background: #0f3a33; color: #34d399; border-color: #1b6b5a; }
+.b-no { background: var(--surface-2); color: var(--muted); border-color: var(--border); }
+.b-pending { background: #3d3210; color: var(--gold-light); border-color: var(--gold-dark); }
+.b-rejected { background: #3a1626; color: var(--danger); border-color: #7f2f45; }
+
+/* ---------- Формалар ---------- */
+form { display: grid; gap: 14px; max-width: 440px; }
+label { display: grid; gap: 6px; font-size: 13px; font-weight: 500; color: var(--muted); }
+input, select, textarea {
+  font: inherit;
+  font-size: 14px;
+  color: var(--text);
+  padding: 10px 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color-scheme: dark;
+}
+input::placeholder, textarea::placeholder { color: #5b6b9a; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+input[type="file"] { padding: 8px; font-size: 13px; }
+input[type="file"]::file-selector-button {
+  font: inherit;
+  font-size: 13px;
+  color: var(--gold);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* ---------- Кестелер ---------- */
+.table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px 16px; text-align: left; font-size: 14px; border-bottom: 1px solid var(--border); }
+th {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--gold);
+  background: var(--surface-2);
+}
+tr:last-child td { border-bottom: 0; }
+tr:hover td { background: var(--surface-2); }
+small { color: var(--muted); }
+
+/* ---------- Хабарламалар ---------- */
+.msg {
+  max-width: 1040px;
+  margin: 16px auto 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  border: 1px solid transparent;
+}
+.msg.err { background: #3a1626; color: #fda4af; border-color: #7f2f45; }
+.msg.good { background: #0f3a33; color: #6ee7b7; border-color: #1b6b5a; }
+
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+
+/* ---------- Фото және аватарка ---------- */
+.car-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--surface-2);
+  display: block;
+  margin-bottom: 14px;
+}
+.car-img-lg { height: 320px; border-radius: var(--radius); }
+.noimg { display: flex; align-items: center; justify-content: center; font-size: 44px; color: #3b4a7a; }
+.thumb { width: 64px; height: 42px; object-fit: cover; border-radius: 6px; background: var(--surface-2); display: block; }
+.avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface-2);
+  border: 2px solid var(--gold);
+  display: block;
+  margin-bottom: 18px;
+}
+.avatar.noimg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+
+/* ---------- Мобильді нұсқа ---------- */
+@media (max-width: 640px) {
+  header { padding: 12px 16px; }
+  main { margin: 24px auto; }
+  h2 { font-size: 22px; }
+  .car-img-lg { height: 220px; }
+}
+
+/* ---------- Қосымша: шапкадағы батырмалар мен логотип жиегі ---------- */
+
+/* Навигация батырмаларын жіңішке сары сызық қоршайды */
+nav button.ghost {
+  border: 1px solid var(--gold);
+}
+nav button.ghost:hover {
+  border-color: var(--gold-light);
+}
+
+/* Логотип домалақ, айналасында кішкентай сары сызық */
+.logo .logo-img {
+  width: 40px;
+  height: 40px;
+  padding: 4px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  object-fit: contain;
+  background: var(--surface);
+}
+
+/* ---------- Кіру беті: форма мен фото бір блокта ---------- */
+.auth-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* Ішкі форма блогының өз фоны мен жиегі болмайды */
+.auth-wrap .box {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 32px;
+}
+
+/* Фото: жиексіз, блоктың оң жағын толық алып тұрады */
+.auth-photo {
+  min-height: 360px;
+  background: var(--surface) url('/auto.png') center / 75% no-repeat;
+}
+
+@media (max-width: 760px) {
+  .auth-wrap { grid-template-columns: 1fr; }
+  .auth-photo { display: none; }
+}
+
+/* ---------- Эффект 1: карточкалар бірінен соң бірі шығады ---------- */
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.grid > .card {
+  animation: cardIn .6s ease-out backwards;
+  animation-delay: .65s; /* 12-ден кейінгі карточкалар үшін */
+}
+.grid > .card:nth-child(1)  { animation-delay: .05s; }
+.grid > .card:nth-child(2)  { animation-delay: .15s; }
+.grid > .card:nth-child(3)  { animation-delay: .25s; }
+.grid > .card:nth-child(4)  { animation-delay: .35s; }
+.grid > .card:nth-child(5)  { animation-delay: .45s; }
+.grid > .card:nth-child(6)  { animation-delay: .55s; }
+.grid > .card:nth-child(7)  { animation-delay: .60s; }
+.grid > .card:nth-child(8)  { animation-delay: .65s; }
+.grid > .card:nth-child(9)  { animation-delay: .70s; }
+.grid > .card:nth-child(10) { animation-delay: .75s; }
+.grid > .card:nth-child(11) { animation-delay: .80s; }
+.grid > .card:nth-child(12) { animation-delay: .85s; }
+
+/* ---------- Эффект 2: үстіне барғанда сары жарық және көтерілу ---------- */
+.card {
+  position: relative;
+  isolation: isolate; /* жарық карточканың артында қалуы үшін */
+  transition: transform .25s ease;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    0 0 26px 4px rgba(212, 175, 55, .38),
+    0 0 70px 10px rgba(212, 175, 55, .16);
+  opacity: 0;                  /* жай күйде жарық жоқ */
+  transition: opacity .3s ease;
+}
+.card:hover { transform: translateY(-8px); }  /* сәл жоғары көтеріледі */
+.card:hover::before { opacity: 1; }           /* сары жарық жанады */
+
+/* Анимацияны қаламайтындар үшін (жүйе параметрі) */
+@media (prefers-reduced-motion: reduce) {
+  .grid > .card { animation: none; }
+  .card, .card::before { transition: none; }
+}

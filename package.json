@@ -1,0 +1,16 @@
+{
+  "name": "autorent",
+  "version": "1.0.0",
+  "description": "AutoRent - автокөлік жалға алу платформасы (JWT + bcrypt + рөлдер)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0"
+  }
+}
